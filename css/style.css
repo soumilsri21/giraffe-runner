@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #fff;
+  color: #444;
+  display: flex;
+  justify-content: center;
+  min-height: 100%;
+}
+
+.offline-page {
+  width: min(920px, calc(100% - 48px));
+  padding: 72px 0 48px;
+}
+
+.icon-offline {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 20px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%239aa0a6'%3E%3Cpath d='M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3c-1.65-1.66-4.34-1.66-6 0zm-4-4l2 2c2.76-2.76 7.24-2.76 10 0l2-2C15.14 9.14 8.87 9.14 5 13z'/%3E%3C/svg%3E")
+    center / 40px no-repeat;
+}
+
+h1 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #222;
+  margin-bottom: 16px;
+}
+
+.suggestions {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.suggestions ul {
+  margin: 8px 0 0 22px;
+}
+
+.error-code {
+  color: #696969;
+  font-size: 0.8rem;
+  margin-bottom: 28px;
+}
+
+.game-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  user-select: none;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+  cursor: pointer;
+}
+
+.hint {
+  margin-top: 10px;
+  color: #9aa0a6;
+  font-size: 0.75rem;
+}
